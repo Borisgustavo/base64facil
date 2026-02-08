@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <!-- Base64 Tool - Sitemap -->
+
+    <!-- Página Principal -->
+    <url>
+        <loc>https://base64tool.com/</loc>
+        <lastmod>2026-02-07</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="es" href="https://base64tool.com/"/>
+    </url>
+
+    <!-- Acerca de -->
+    <url>
+        <loc>https://base64tool.com/about.html</loc>
+        <lastmod>2026-02-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="es" href="https://base64tool.com/about.html"/>
+    </url>
+
+    <!-- Divulgación de Publicidad -->
+    <url>
+        <loc>https://base64tool.com/advertising.html</loc>
+        <lastmod>2026-02-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+        <xhtml:link rel="alternate" hreflang="es" href="https://base64tool.com/advertising.html"/>
+    </url>
+
+    <!-- Política de Privacidad -->
+    <url>
+        <loc>https://base64tool.com/privacy.html</loc>
+        <lastmod>2026-02-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+        <xhtml:link rel="alternate" hreflang="es" href="https://base64tool.com/privacy.html"/>
+    </url>
+
+    <!-- Términos y Condiciones -->
+    <url>
+        <loc>https://base64tool.com/terms.html</loc>
+        <lastmod>2026-02-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+        <xhtml:link rel="alternate" hreflang="es" href="https://base64tool.com/terms.html"/>
+    </url>
+
+</urlset>

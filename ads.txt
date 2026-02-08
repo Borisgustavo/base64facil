@@ -1,0 +1,112 @@
+# ==============================================================================
+# ads.txt for Base64 Tool (https://base64tool.com)
+# ==============================================================================
+# Authorized Digital Sellers (ads.txt) - IAB Tech Lab Initiative
+#
+# This file authorizes specific advertising systems to sell ad inventory on
+# this site. This helps prevent counterfeit inventory and protects revenue.
+#
+# Format: <domain>, <publisher_id>, <relationship_type>, <certification_id>
+#
+# Learn more: https://support.google.com/adsense/answer/12171612
+# ==============================================================================
+
+# -----------------------------------------------------------------------------
+# Google AdSense
+# -----------------------------------------------------------------------------
+# IMPORTANT: Replace pub-0000000000000000 with your actual AdSense Publisher ID
+#
+# Where to find your Publisher ID:
+# 1. Sign in to your AdSense account
+# 2. Click on "Account" in the left sidebar
+# 3. Your Publisher ID is displayed near the top of the page
+#
+# Format fields:
+# - google.com: The advertising system domain
+# - pub-XXXXXXXXXXXXXXXX: Your AdSense Publisher ID (16 characters after pub-)
+# - DIRECT: You have a direct business relationship with Google
+# - f08c47fec0942fa0: Google AdSense's certification authority ID
+# -----------------------------------------------------------------------------
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# ==============================================================================
+# INSTRUCTIONS FOR DEPLOYMENT
+# ==============================================================================
+#
+# 1. Replace the placeholder Publisher ID:
+#    - Find: pub-0000000000000000
+#    - Replace with: Your actual AdSense Publisher ID (e.g., pub-1234567890123456)
+#
+# 2. Upload to root directory:
+#    - Location: https://base64tool.com/ads.txt
+#    - Must be accessible via HTTPS at the root level
+#
+# 3. Verify deployment:
+#    - Visit: https://base64tool.com/ads.txt
+#    - The file should display in your browser
+#    - No HTML or extra formatting should appear
+#
+# 4. Check AdSense status:
+#    - Sign in to AdSense
+#    - Go to Sites → Your site
+#    - Check ads.txt status should show "Authorized"
+#    - If not, click "Check for updates"
+#
+# 5. Timeframe:
+#    - Changes may take a few days to reflect in AdSense
+#    - Low-traffic sites may take up to a month
+#    - Ads may take up to an hour to appear after authorization
+#
+# ==============================================================================
+# ADDING OTHER AD NETWORKS (OPTIONAL)
+# ==============================================================================
+#
+# If you use other ad networks, add them below following this format:
+#
+# <ad_system_domain>, <publisher_id>, <relationship_type>, <certification_id>
+#
+# Relationship types:
+# - DIRECT: Direct relationship with the advertising system
+# - RESELLER: Authorization through a reseller or intermediary
+#
+# Example entries (commented out - uncomment and modify if needed):
+#
+# # OpenX (if applicable)
+# # openx.com, pub-XXXXXXXXXXXXXXXX, DIRECT, 6a698e2ec38604c6
+#
+# # Magnite (if applicable)
+# # pubmatic.com, pub-XXXXXXXXXXXXXXXX, DIRECT, 5d62403b186f2ace
+#
+# Contact your ad network for their specific ads.txt information.
+#
+# ==============================================================================
+# TROUBLESHOOTING
+# ==============================================================================
+#
+# Common issues and solutions:
+#
+# 1. ads.txt status shows "Not found":
+#    - Verify file is at root: https://base64tool.com/ads.txt
+#    - Check file permissions (should be publicly readable)
+#    - Ensure filename is exactly "ads.txt" (lowercase)
+#
+# 2. ads.txt status shows "Unauthorized":
+#    - Verify Publisher ID matches your AdSense account exactly
+#    - Check for extra spaces or typos in the line
+#    - Ensure format: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# 3. Changes not reflecting:
+#    - Wait a few days for AdSense to recheck
+#    - Click "Check for updates" in AdSense Sites page
+#    - Clear browser cache when verifying
+#
+# ==============================================================================
+# MAINTENANCE
+# ==============================================================================
+#
+# - Keep this file updated with all authorized sellers
+# - Remove entries for ad networks you no longer use
+# - Review quarterly to ensure accuracy
+# - Monitor AdSense for any ads.txt alerts
+#
+# ==============================================================================

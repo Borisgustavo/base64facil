@@ -1,0 +1,23 @@
+# robots.txt para Base64 Tool
+# Permite a todos los crawlers acceder al sitio
+
+User-agent: *
+Allow: /
+
+# Permitir explícitamente a Google AdSense
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: Googlebot-Ads
+Allow: /
+
+# Sitemap
+Sitemap: https://base64tool.com/sitemap.xml
+
+# Bloquear acceso a archivos de configuración
+Disallow: /z-ai.md
+Disallow: /*.md$
+
+# Bloquear acceso a archivos temporales si los hubiera
+Disallow: /tmp/
+Disallow: /temp/
